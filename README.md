@@ -1,18 +1,62 @@
-# 💫 About Me:
-💫 About Me:<br>👋 Hi, I’m Kathir!<br>I’m a passionate and curious learner, currently exploring the world of C programming, data structures, and computer science fundamentals. I enjoy solving problems, building simple projects, and continuously improving my coding skills.<br><br>🛠️ Technologies I’m familiar with:<br>💻 C, HTML,CSS,JAVASCRIPT,JAVA<br><br>🧠 Data Structures & Algorithms<br><br>🔗 Linked Lists, Stacks, Queues<br><br>🔍 Debugging and Code Optimization<br><br>🌱 Currently learning:<br><br>💻 Full Stack Development (Basics)<br><br>🐧 Linux commands and shell scripting<br><br>📫 How to reach me:<br>📧 Email: [kathirut234@gmail.com]<br><br>💬 Ask me about C,HTML,CSS,JAVASCRIPT,JAVA and debugging!<br><br>🔗 Connect with me on LinkedIn (linkedin.com/in/kathir-u-s-398a2b347)<br><br>⚡ Fun fact:<br>I love fixing tricky bugs and turning logic into working code. I believe that “Every bug is a chance to learn something new!”<br>
+# Hi, I'm Kathir U S 👋
 
+### Aspiring Software Engineer | Full-Stack & AI Developer
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/heart_slayer_ray) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Kathirusofficial) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kathirut234@gmail.com) 
+I’m a Computer Science and Engineering student who enjoys building practical software projects, exploring AI-powered applications, and strengthening problem-solving skills.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Kathirusofficial&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Kathirusofficial&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kathirusofficial&theme=shadow_blue&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🎓 **B.E. Computer Science and Engineering** — Sri Shakthi Institute of Engineering and Technology (2024–2028)
+- 📍 Tamil Nadu, India
+- 🌱 Currently learning: Prompt Engineering and improving my software development skills
+- 💬 Interested in: Full-stack development, backend systems, AI/ML applications, and problem solving
+- 📫 **Email:** [kathirut234@gmail.com](mailto:kathirut234@gmail.com)
+- 🔗 **LinkedIn:** [Kathir U S](https://www.linkedin.com/in/Kathirusofficial)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧰 Technologies & Tools
+
+**Languages**  
+Java · Python · JavaScript · TypeScript · Kotlin · HTML · CSS
+
+**Frontend**  
+React · Vite · Tailwind CSS
+
+**Backend & APIs**  
+Node.js · Express · FastAPI · REST APIs
+
+**Databases & Data**  
+MongoDB · MySQL · XGBoost
+
+**Tools**  
+Git · GitHub · Postman · VS Code · Figma
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Repository |
+|---|---|---|
+| **RepoProof AI** | AI-assisted repository analysis and code-grounded developer evaluation. | [View project](https://github.com/Kathirusofficial/RepoProof-AI) |
+| **CivicConnect AI** | AI-enabled civic complaint reporting and management platform. | [View project](https://github.com/Kathirusofficial/CivicConnect-AI) |
+| **Agri-AI Market Connect** | Agriculture-focused platform connecting farmers and buyers with AI-assisted features. | [View project](https://github.com/Kathirusofficial/Agri-AI-Market-Connect) |
+| **Fraud Prevention** | Machine-learning-based online transaction fraud prevention project. | [View project](https://github.com/Kathirusofficial/AI-Powered-Online-Transaction-Fraud-Prevention) |
+| **Developer Portfolio** | Personal portfolio showcasing projects and development skills. | [View project](https://github.com/Kathirusofficial/kathir-developer-portfolio) |
+
+---
+
+## 📊 GitHub Activity
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kathirusofficial&show_icons=true&hide_border=true&theme=transparent" alt="Kathir's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kathirusofficial&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating on meaningful projects, and connecting with fellow developers.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Kathirusofficial)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kathirut234@gmail.com)
+
